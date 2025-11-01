@@ -1,0 +1,25 @@
+@import './base.css';
+
+* {
+  box-sizing: border-box;
+}
+
+#app {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #667eea;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #5568d3;
+}
